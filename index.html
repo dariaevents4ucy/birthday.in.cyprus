@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Welcome Dinner — Влад & Катя</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <button class="menu-button" aria-label="Меню" onclick="document.body.classList.toggle('menu-open')">
+    <span></span><span></span><span></span>
+  </button>
+
+  <nav class="menu">
+    <a href="#program">Программа</a>
+    <a href="#location">Локация</a>
+    <a href="#timer">Таймер</a>
+    <a href="#dresscode">Дресс-код</a>
+    <a href="#rsvp">RSVP</a>
+  </nav>
+
+  <header class="hero">
+    <div class="sea-window"></div>
+    <div class="olive olive-1">🫒</div>
+    <div class="olive olive-2">🌿</div>
+    <div class="vase vase-left">🏺<span>🌺</span></div>
+    <div class="vase vase-right">🏺<span>🌺</span></div>
+
+    <div class="arch-card reveal">
+      <div class="icon">❧</div>
+      <h1>Праздничные выходные<br>уже скоро!</h1>
+      <p class="upper">Все наши дорогие путешественники,<br>которые совсем скоро доберутся<br>к нам из разных городов и стран!</p>
+      <i></i>
+      <p>Будем рады видеть вас вечером 10 июля<br>на нашем Welcome Dinner<br>в Columbia Beach Resort.</p>
+      <i></i>
+      <p>Начнем выходные по-кипрски: с моря,<br>вкусной еды, хорошего вина, живой музыки,<br>бузуки, национальных танцев<br>и настоящего кипрского гостеприимства.</p>
+      <div class="date">10 июля</div>
+      <p class="schedule">18:30 · Welcome Cocktail в Apollo Ouzeri<br>19:00 · ужин в Apollo Tavern</p>
+      <div class="note">И, пожалуйста, никаких каблуков!<br>Чтобы лихо отплясывать сиртаки вместе<br>с музыкантами и танцорами.</div>
+      <h2>Начинаем праздновать!</h2>
+      <div class="names">ВАШИ<br>ВЛАД & КАТЯ</div>
+      <a class="down" href="#program">↓</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="program" class="section reveal">
+      <h3>Программа вечера</h3>
+      <div class="timeline">
+        <div><span>🍸</span><strong>18:30</strong><p>Welcome Cocktail<br>в Apollo Ouzeri</p></div>
+        <div><span>🍽️</span><strong>19:00</strong><p>Ужин<br>в Apollo Tavern</p></div>
+        <div><span>🎶</span><strong>Вечер</strong><p>Живая музыка, бузуки,<br>танцы и кипрская атмосфера</p></div>
+      </div>
+    </section>
+
+    <section id="location" class="section location reveal">
+      <h3>Локация</h3>
+      <div class="location-card">
+        <div class="photo"></div>
+        <div>
+          <h4>Columbia Beach Resort</h4>
+          <p>Apollo Ouzeri & Apollo Tavern<br>Лимассол, Кипр</p>
+          <a class="button" href="https://www.google.com/maps/search/Columbia+Beach+Resort+Cyprus" target="_blank">Построить маршрут</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="timer" class="section reveal">
+      <h3>До встречи осталось</h3>
+      <div class="countdown">
+        <div><strong id="days">00</strong><span>дней</span></div>
+        <div><strong id="hours">00</strong><span>часов</span></div>
+        <div><strong id="minutes">00</strong><span>минут</span></div>
+        <div><strong id="seconds">00</strong><span>секунд</span></div>
+      </div>
+    </section>
+
+    <section id="dresscode" class="section reveal">
+      <h3>Дресс-код</h3>
+      <div class="dress-grid">
+        <div><b>Для девушек</b><p>Легкие платья, оттенки белого, бежевого и голубого.</p></div>
+        <div><b>Для мужчин</b><p>Linen, smart casual, светлые оттенки.</p></div>
+        <div><b>Никаких каблуков ☺</b><p>Танцуем сиртаки!</p></div>
+      </div>
+    </section>
+
+    <section id="rsvp" class="section rsvp reveal">
+      <h3>Подтвердите ваше присутствие</h3>
+      <p>Пожалуйста, подтвердите, сможете ли вы присоединиться к нашему празднику.</p>
+      <form onsubmit="sendRSVP(event)">
+        <input id="guestName" placeholder="Ваше имя" required>
+        <select id="guestCount">
+          <option>1 гость</option>
+          <option>2 гостя</option>
+          <option>3 гостя</option>
+          <option>4 гостя</option>
+        </select>
+        <button type="submit">Я буду!</button>
+      </form>
+      <small id="thanks"></small>
+    </section>
+  </main>
+
+  <footer>С любовью,<br>Влад & Катя</footer>
+  <script src="script.js"></script>
+</body>
+</html>
